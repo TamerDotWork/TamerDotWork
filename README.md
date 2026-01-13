@@ -19,11 +19,11 @@ Welcome to my GitHub! I build **AI-powered tools, intelligent agents, and data-d
 An **agentic AI virtual assistant** for banking that uses multi-agent design and RAG with LLMs to deliver secure, context-aware financial chat support.  
 [Repo →](https://github.com/TamerDotWork/AccessPlus)
 
-### 🤖 LangChainAgent
+### LangChainAgent
 Modular LangChain agent setups and workflows for complex AI task orchestration.  
 [Repo →](https://github.com/TamerDotWork/LangChainAgent)
 
-### 📈 Stocks-Prediction-Algorithm-Trading
+### Stocks-Prediction-Algorithm-Trading
 Machine learning and AI-based trading and prediction tools for financial data.  
 [Repo →](https://github.com/TamerDotWork/Stocks-Prediction-Algorithm-Trading)
 
@@ -47,6 +47,5 @@ Email: [tamerdotwork@gmail.com]
 
 ---
 
-## ⚡ Fun Fact
 
 I love building **agentic AI systems that think, plan, and act**—and I document everything here on GitHub!
