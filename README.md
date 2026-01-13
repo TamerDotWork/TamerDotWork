@@ -1,4 +1,4 @@
-# Hi, I’m Tamer Shaaban (TamerDotWork)
+# Hi, I’m Tamer
 
 Welcome to my GitHub! I build **AI-powered tools, intelligent agents, and data-driven applications** with a focus on **practical products and innovative automation**.  
 
@@ -31,7 +31,7 @@ Machine learning and AI-based trading and prediction tools for financial data.
 
 ---
 
-## 🛠 Skills & Tech Stack
+## Skills & Tech Stack
 
 - **Programming Languages:** Python, JavaScript  
 - **AI & LLMs:** Gemini-Flash, Llama, Mistral, RAG pipelines  
